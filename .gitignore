@@ -1,0 +1,12 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+*.log

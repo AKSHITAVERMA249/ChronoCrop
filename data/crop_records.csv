@@ -1,0 +1,349 @@
+region,crop,year,area_ha,production_t,Season
+Ludhiana,Maize,1997,4000.0,10000.0,Kharif
+Ludhiana,Rice,1997,234000.0,899000.0,Kharif
+Ludhiana,Maize,1998,3000.0,10000.0,Kharif
+Ludhiana,Rice,1998,241000.0,789000.0,Kharif
+Ludhiana,Maize,1999,4000.0,12000.0,Kharif
+Ludhiana,Rice,1999,237000.0,856000.0,Kharif
+Ludhiana,Maize,2000,4000.0,17000.0,Kharif
+Ludhiana,Rice,2000,238000.0,939000.0,Kharif
+Ludhiana,Maize,2001,5000.0,17000.0,Kharif
+Ludhiana,Rice,2001,235000.0,916000.0,Kharif
+Ludhiana,Maize,2002,4000.0,13000.0,Kharif
+Ludhiana,Rice,2002,236000.0,1020000.0,Kharif
+Ludhiana,Maize,2003,3000.0,10000.0,Kharif
+Ludhiana,Rice,2003,241000.0,1047000.0,Kharif
+Ludhiana,Maize,2004,2000.0,6000.0,Kharif
+Ludhiana,Rice,2004,400000.0,1144000.0,Kharif
+Ludhiana,Maize,2005,2000.0,7000.0,Kharif
+Ludhiana,Rice,2005,250000.0,1130000.0,Kharif
+Ludhiana,Maize,2006,2000.0,9000.0,Kharif
+Ludhiana,Rice,2006,248000.0,1084000.0,Kharif
+Ludhiana,Maize,2007,2000.0,7000.0,Kharif
+Ludhiana,Rice,2007,250000.0,1133000.0,Kharif
+Ludhiana,Maize,2008,2000.0,7000.0,Kharif
+Ludhiana,Rice,2008,254000.0,1135000.0,Kharif
+Ludhiana,Maize,2009,2000.0,9000.0,Kharif
+Ludhiana,Rice,2009,257000.0,1206000.0,Kharif
+Ludhiana,Maize,2010,2000.0,7000.0,Kharif
+Ludhiana,Rice,2010,257000.0,1133000.0,Kharif
+Ludhiana,Maize,2011,2000.0,6000.0,Kharif
+Ludhiana,Rice,2011,257000.0,1094000.0,Kharif
+Ludhiana,Maize,2012,3000.0,8000.0,Kharif
+Ludhiana,Rice,2012,257000.0,1169000.0,Kharif
+Ludhiana,Millet (Bajra),2013,300.0,300.0,Kharif
+Ludhiana,Maize,2013,2000.0,14000.0,Kharif
+Ludhiana,Rice,2013,257000.0,1137000.0,Kharif
+Ludhiana,Maize,2014,3000.0,21000.0,Kharif
+Ludhiana,Rice,2014,257000.0,1119000.0,Kharif
+Meerut,Millet (Bajra),1997,27.0,38.0,Kharif
+Meerut,Maize,1997,4556.0,6817.0,Kharif
+Meerut,Rice,1997,17696.0,44758.0,Kharif
+Meerut,Millet (Bajra),1998,44.0,54.0,Kharif
+Meerut,Maize,1998,3964.0,7003.0,Kharif
+Meerut,Rice,1998,18878.0,41048.0,Kharif
+Meerut,Millet (Bajra),1999,411.0,620.0,Kharif
+Meerut,Maize,1999,3146.0,3789.0,Kharif
+Meerut,Rice,1999,20624.0,51208.0,Kharif
+Meerut,Millet (Bajra),2000,76.0,97.0,Kharif
+Meerut,Maize,2000,2640.0,5504.0,Kharif
+Meerut,Rice,2000,21226.0,48008.0,Kharif
+Meerut,Millet (Bajra),2001,74.0,74.0,Kharif
+Meerut,Maize,2001,2404.0,5764.0,Kharif
+Meerut,Rice,2001,19823.0,42559.0,Kharif
+Meerut,Millet (Bajra),2002,40.0,51.0,Kharif
+Meerut,Maize,2002,1615.0,2148.0,Kharif
+Meerut,Rice,2002,13220.0,30021.0,Kharif
+Meerut,Millet (Bajra),2003,58.0,83.0,Kharif
+Meerut,Maize,2003,1507.0,2049.0,Kharif
+Meerut,Rice,2003,14320.0,33423.0,Kharif
+Meerut,Millet (Bajra),2004,73.0,108.0,Kharif
+Meerut,Maize,2004,1073.0,1182.0,Kharif
+Meerut,Rice,2004,15186.0,38020.0,Kharif
+Meerut,Sugarcane,2004,128829.0,8762949.0,Kharif
+Meerut,Millet (Bajra),2005,51.0,73.0,Kharif
+Meerut,Maize,2005,1259.0,1960.0,Kharif
+Meerut,Rice,2005,12110.0,27199.0,Kharif
+Meerut,Sugarcane,2005,129623.0,8792587.0,Kharif
+Meerut,Millet (Bajra),2006,52.0,64.0,Kharif
+Meerut,Maize,2006,279.0,524.0,Kharif
+Meerut,Rice,2006,15848.0,39921.0,Kharif
+Meerut,Sugarcane,2006,128829.0,8928365.0,Kharif
+Meerut,Millet (Bajra),2007,37.0,56.0,Kharif
+Meerut,Maize,2007,449.0,883.0,Kharif
+Meerut,Rice,2007,13707.0,32335.0,Kharif
+Meerut,Sugarcane,2007,136578.0,9501458.0,Kharif
+Meerut,Millet (Bajra),2008,16.0,29.0,Kharif
+Meerut,Maize,2008,702.0,1542.0,Kharif
+Meerut,Rice,2008,17372.0,39938.0,Kharif
+Meerut,Sugarcane,2008,129457.0,8221037.0,Kharif
+Meerut,Millet (Bajra),2009,126.0,242.0,Kharif
+Meerut,Maize,2009,339.0,645.0,Kharif
+Meerut,Rice,2009,17629.0,45113.0,Kharif
+Meerut,Sugarcane,2009,128483.0,8430027.0,Kharif
+Meerut,Millet (Bajra),2010,20.0,36.0,Kharif
+Meerut,Maize,2010,237.0,464.0,Kharif
+Meerut,Rice,2010,17605.0,38608.0,Kharif
+Meerut,Sugarcane,2010,129711.0,8560407.0,Kharif
+Meerut,Millet (Bajra),2011,7.0,13.0,Kharif
+Meerut,Maize,2011,347.0,750.0,Kharif
+Meerut,Rice,2011,16159.0,42143.0,Kharif
+Meerut,Sugarcane,2011,130586.0,8236843.0,Kharif
+Meerut,Millet (Bajra),2012,30.0,70.0,Kharif
+Meerut,Maize,2012,244.0,579.0,Kharif
+Meerut,Rice,2012,16117.0,44273.0,Kharif
+Meerut,Sugarcane,2012,132541.0,9023391.0,Kharif
+Meerut,Millet (Bajra),2013,46.0,62.0,Kharif
+Meerut,Maize,2013,677.0,1619.0,Kharif
+Meerut,Rice,2013,14493.0,39305.0,Kharif
+Meerut,Sugarcane,2013,135532.0,9643373.0,Kharif
+Meerut,Millet (Bajra),2014,27.0,55.0,Kharif
+Meerut,Maize,2014,167.0,393.0,Kharif
+Meerut,Rice,2014,14466.0,42892.0,Kharif
+Meerut,Sugarcane,2014,121109.0,9506088.0,Kharif
+Dehradun,Maize,2000,11602.0,19229.0,Kharif
+Dehradun,Rice,2000,13786.0,25606.0,Kharif
+Dehradun,Maize,2001,11527.0,14420.0,Kharif
+Dehradun,Rice,2001,13364.0,24396.0,Kharif
+Dehradun,Maize,2002,11713.0,15611.0,Kharif
+Dehradun,Rice,2002,13106.0,25244.0,Kharif
+Dehradun,Maize,2003,10439.0,17994.0,Kharif
+Dehradun,Rice,2003,13220.0,27981.0,Kharif
+Dehradun,Maize,2004,11500.0,19106.0,Kharif
+Dehradun,Rice,2004,12317.0,23415.0,Kharif
+Dehradun,Maize,2005,10917.0,16854.0,Kharif
+Dehradun,Rice,2005,12344.0,25667.0,Kharif
+Dehradun,Maize,2006,10681.0,17667.0,Kharif
+Dehradun,Rice,2006,12091.0,24734.0,Kharif
+Dehradun,Maize,2007,11006.0,23349.0,Kharif
+Dehradun,Rice,2007,11795.0,25112.0,Kharif
+Dehradun,Millet (Bajra),2008,20.0,19.0,Kharif
+Dehradun,Maize,2008,10659.0,16938.0,Kharif
+Dehradun,Rice,2008,11428.0,23706.0,Kharif
+Dehradun,Maize,2009,10325.0,16427.0,Kharif
+Dehradun,Rice,2009,11168.0,21268.0,Kharif
+Dehradun,Maize,2010,9540.0,17522.0,Kharif
+Dehradun,Rice,2010,11193.0,21827.0,Kharif
+Dehradun,Maize,2011,9244.0,15920.0,Kharif
+Dehradun,Rice,2011,10905.0,23083.0,Kharif
+Dehradun,Maize,2012,8811.0,13126.0,Kharif
+Dehradun,Rice,2012,11047.0,22704.0,Kharif
+Dehradun,Maize,2013,8647.0,10335.0,Kharif
+Dehradun,Rice,2013,10112.0,21537.0,Kharif
+Dehradun,Maize,2014,8367.0,20194.0,Kharif
+Dehradun,Rice,2014,9179.0,17672.0,Kharif
+Dehradun,Sugarcane,2014,4707.0,309721.0,Kharif
+Haridwar,Millet (Bajra),2000,11.0,15.0,Kharif
+Haridwar,Maize,2000,1962.0,2876.0,Kharif
+Haridwar,Rice,2000,23046.0,48675.0,Kharif
+Haridwar,Millet (Bajra),2001,37.0,48.0,Kharif
+Haridwar,Maize,2001,1763.0,2674.0,Kharif
+Haridwar,Rice,2001,21616.0,45520.0,Kharif
+Haridwar,Millet (Bajra),2002,1.0,1.0,Kharif
+Haridwar,Maize,2002,1196.0,2154.0,Kharif
+Haridwar,Rice,2002,16208.0,34127.0,Kharif
+Haridwar,Millet (Bajra),2003,1.0,1.0,Kharif
+Haridwar,Maize,2003,1344.0,2412.0,Kharif
+Haridwar,Rice,2003,18833.0,38260.0,Kharif
+Haridwar,Maize,2004,1396.0,2246.0,Kharif
+Haridwar,Rice,2004,19891.0,45130.0,Kharif
+Haridwar,Maize,2005,1288.0,2519.0,Kharif
+Haridwar,Rice,2005,17137.0,31462.0,Kharif
+Haridwar,Millet (Bajra),2006,2.0,2.0,Kharif
+Haridwar,Maize,2006,1056.0,1498.0,Kharif
+Haridwar,Rice,2006,12611.0,24586.0,Kharif
+Haridwar,Maize,2007,883.0,1080.0,Kharif
+Haridwar,Rice,2007,10953.0,24659.0,Kharif
+Haridwar,Maize,2008,1106.0,1830.0,Kharif
+Haridwar,Rice,2008,17140.0,37098.0,Kharif
+Haridwar,Maize,2009,1014.0,2047.0,Kharif
+Haridwar,Rice,2009,19245.0,42373.0,Kharif
+Haridwar,Maize,2010,838.0,1556.0,Kharif
+Haridwar,Rice,2010,18237.0,29285.0,Kharif
+Haridwar,Maize,2011,775.0,1134.0,Kharif
+Haridwar,Rice,2011,15440.0,30652.0,Kharif
+Haridwar,Millet (Bajra),2012,1.0,1.0,Kharif
+Haridwar,Maize,2012,779.0,1339.0,Kharif
+Haridwar,Rice,2012,13575.0,30673.0,Kharif
+Haridwar,Millet (Bajra),2013,1.0,1.0,Kharif
+Haridwar,Maize,2013,561.0,1056.0,Kharif
+Haridwar,Rice,2013,11781.0,23232.0,Kharif
+Haridwar,Maize,2014,483.0,681.0,Kharif
+Haridwar,Rice,2014,12985.0,28856.0,Kharif
+Haridwar,Sugarcane,2014,72710.0,4304432.0,Kharif
+Pantnagar,Maize,2000,604.0,1110.0,Kharif
+Pantnagar,Rice,2000,94531.0,290122.0,Kharif
+Pantnagar,Millet (Bajra),2001,7.0,9.0,Kharif
+Pantnagar,Maize,2001,316.0,479.0,Kharif
+Pantnagar,Rice,2001,94713.0,289134.0,Kharif
+Pantnagar,Millet (Bajra),2002,3.0,4.0,Kharif
+Pantnagar,Maize,2002,265.0,477.0,Kharif
+Pantnagar,Rice,2002,94281.0,288037.0,Kharif
+Pantnagar,Millet (Bajra),2003,2.0,2.0,Kharif
+Pantnagar,Maize,2003,310.0,563.0,Kharif
+Pantnagar,Rice,2003,96566.0,254699.0,Kharif
+Pantnagar,Maize,2004,252.0,685.0,Kharif
+Pantnagar,Rice,2004,100560.0,270220.0,Kharif
+Pantnagar,Maize,2005,203.0,443.0,Kharif
+Pantnagar,Rice,2005,101780.0,269787.0,Kharif
+Pantnagar,Millet (Bajra),2006,9.0,11.0,Kharif
+Pantnagar,Maize,2006,108.0,200.0,Kharif
+Pantnagar,Rice,2006,100822.0,283757.0,Kharif
+Pantnagar,Maize,2007,166.0,252.0,Kharif
+Pantnagar,Rice,2007,94447.0,268565.0,Kharif
+Pantnagar,Maize,2008,77.0,117.0,Kharif
+Pantnagar,Rice,2008,102098.0,265223.0,Kharif
+Pantnagar,Maize,2009,69.0,105.0,Kharif
+Pantnagar,Rice,2009,105297.0,303122.0,Kharif
+Pantnagar,Maize,2010,64.0,141.0,Kharif
+Pantnagar,Rice,2010,104602.0,257494.0,Kharif
+Pantnagar,Maize,2011,18.0,41.0,Kharif
+Pantnagar,Rice,2011,101637.0,295392.0,Kharif
+Pantnagar,Maize,2012,26.0,64.0,Kharif
+Pantnagar,Rice,2012,103064.0,318027.0,Kharif
+Pantnagar,Maize,2013,22.0,54.0,Kharif
+Pantnagar,Rice,2013,102169.0,321436.0,Kharif
+Pantnagar,Maize,2014,24.0,53.0,Kharif
+Pantnagar,Rice,2014,101482.0,330419.0,Kharif
+Pantnagar,Sugarcane,2014,19590.0,1255719.0,Kharif
+Ludhiana,Wheat,1997,257000.0,1082000.0,Rabi
+Ludhiana,Wheat,1998,413000.0,1823000.0,Rabi
+Ludhiana,Wheat,1999,259000.0,1312000.0,Rabi
+Ludhiana,Wheat,2000,258000.0,1334000.0,Rabi
+Ludhiana,Wheat,2001,257000.0,1304000.0,Rabi
+Ludhiana,Wheat,2002,254000.0,1142000.0,Rabi
+Ludhiana,Wheat,2003,257000.0,1220000.0,Rabi
+Ludhiana,Wheat,2004,258000.0,1246000.0,Rabi
+Ludhiana,Wheat,2005,257000.0,1228000.0,Rabi
+Ludhiana,Wheat,2006,257000.0,1158000.0,Rabi
+Ludhiana,Wheat,2007,258000.0,1238000.0,Rabi
+Ludhiana,Wheat,2008,259000.0,1137000.0,Rabi
+Ludhiana,Wheat,2009,259000.0,1200000.0,Rabi
+Ludhiana,Wheat,2010,257000.0,1276000.0,Rabi
+Ludhiana,Wheat,2011,257000.0,1381000.0,Rabi
+Ludhiana,Wheat,2012,256000.0,1242000.0,Rabi
+Ludhiana,Wheat,2013,254000.0,1327000.0,Rabi
+Ludhiana,Wheat,2014,253000.0,1129000.0,Rabi
+Meerut,Wheat,1997,82592.0,291966.0,Rabi
+Meerut,Wheat,1998,81965.0,288369.0,Rabi
+Meerut,Wheat,1999,83892.0,324153.0,Rabi
+Meerut,Wheat,2000,86329.0,312225.0,Rabi
+Meerut,Wheat,2001,82542.0,306025.0,Rabi
+Meerut,Wheat,2002,76456.0,279984.0,Rabi
+Meerut,Wheat,2003,77880.0,293444.0,Rabi
+Meerut,Wheat,2004,79633.0,288080.0,Rabi
+Meerut,Wheat,2005,79001.0,285036.0,Rabi
+Meerut,Wheat,2006,81314.0,302651.0,Rabi
+Meerut,Wheat,2007,77856.0,288301.0,Rabi
+Meerut,Wheat,2008,87795.0,314833.0,Rabi
+Meerut,Wheat,2009,81622.0,299308.0,Rabi
+Meerut,Wheat,2010,81215.0,331357.0,Rabi
+Meerut,Wheat,2011,78449.0,330192.0,Rabi
+Meerut,Wheat,2012,78236.0,323115.0,Rabi
+Meerut,Wheat,2013,76532.0,328475.0,Rabi
+Meerut,Wheat,2014,76072.0,245180.0,Rabi
+Dehradun,Wheat,2000,24142.0,31074.0,Rabi
+Dehradun,Wheat,2001,24899.0,43065.0,Rabi
+Dehradun,Wheat,2002,23295.0,41447.0,Rabi
+Dehradun,Wheat,2003,25386.0,41161.0,Rabi
+Dehradun,Wheat,2004,23608.0,46131.0,Rabi
+Dehradun,Wheat,2005,23057.0,34236.0,Rabi
+Dehradun,Wheat,2006,23270.0,51809.0,Rabi
+Dehradun,Wheat,2007,21717.0,48286.0,Rabi
+Dehradun,Wheat,2008,20700.0,39422.0,Rabi
+Dehradun,Wheat,2009,20796.0,44126.0,Rabi
+Dehradun,Wheat,2010,20956.0,48703.0,Rabi
+Dehradun,Wheat,2011,21250.0,51864.0,Rabi
+Dehradun,Wheat,2012,19931.0,45287.0,Rabi
+Dehradun,Wheat,2013,19062.0,47191.0,Rabi
+Dehradun,Wheat,2014,18821.0,29415.0,Rabi
+Haridwar,Wheat,2000,45701.0,113134.0,Rabi
+Haridwar,Wheat,2001,43020.0,108978.0,Rabi
+Haridwar,Wheat,2002,41267.0,96891.0,Rabi
+Haridwar,Wheat,2003,44239.0,100645.0,Rabi
+Haridwar,Wheat,2004,45326.0,97771.0,Rabi
+Haridwar,Wheat,2005,42147.0,101746.0,Rabi
+Haridwar,Wheat,2006,42028.0,115351.0,Rabi
+Haridwar,Wheat,2007,42591.0,110529.0,Rabi
+Haridwar,Wheat,2008,48301.0,133799.0,Rabi
+Haridwar,Wheat,2009,48268.0,131649.0,Rabi
+Haridwar,Wheat,2010,45410.0,116064.0,Rabi
+Haridwar,Wheat,2011,43595.0,121697.0,Rabi
+Haridwar,Wheat,2012,42752.0,123830.0,Rabi
+Haridwar,Wheat,2013,43982.0,118889.0,Rabi
+Haridwar,Wheat,2014,44297.0,91526.0,Rabi
+Pantnagar,Wheat,2000,83673.0,285412.0,Rabi
+Pantnagar,Wheat,2001,85908.0,279034.0,Rabi
+Pantnagar,Wheat,2002,88050.0,275550.0,Rabi
+Pantnagar,Wheat,2003,92086.0,318680.0,Rabi
+Pantnagar,Wheat,2004,95309.0,307290.0,Rabi
+Pantnagar,Wheat,2005,93451.0,281919.0,Rabi
+Pantnagar,Wheat,2006,96024.0,319090.0,Rabi
+Pantnagar,Wheat,2007,97910.0,373379.0,Rabi
+Pantnagar,Wheat,2008,99870.0,373227.0,Rabi
+Pantnagar,Wheat,2009,104469.0,397478.0,Rabi
+Pantnagar,Wheat,2010,102068.0,406529.0,Rabi
+Pantnagar,Wheat,2011,98128.0,404453.0,Rabi
+Pantnagar,Wheat,2012,97632.0,369820.0,Rabi
+Pantnagar,Wheat,2013,98911.0,378237.0,Rabi
+Pantnagar,Wheat,2014,99357.0,296321.0,Rabi
+Ludhiana,Sugarcane,1997,8000.0,470000.0,Whole Year
+Ludhiana,Sugarcane,1998,5000.0,330000.0,Whole Year
+Ludhiana,Sugarcane,1999,6000.0,420000.0,Whole Year
+Ludhiana,Sugarcane,2000,7000.0,470000.0,Whole Year
+Ludhiana,Sugarcane,2001,8000.0,540000.0,Whole Year
+Ludhiana,Sugarcane,2002,8000.0,510000.0,Whole Year
+Ludhiana,Sugarcane,2003,5000.0,270000.0,Whole Year
+Ludhiana,Sugarcane,2004,3000.0,140000.0,Whole Year
+Ludhiana,Sugarcane,2005,2000.0,133000.0,Whole Year
+Ludhiana,Sugarcane,2009,100.0,6000.0,Whole Year
+Ludhiana,Sugarcane,2012,2000.0,136000.0,Whole Year
+Ludhiana,Sugarcane,2013,2000.0,170000.0,Whole Year
+Ludhiana,Sugarcane,2014,3000.0,258000.0,Whole Year
+Meerut,Sugarcane,1997,119796.0,8097970.0,Whole Year
+Meerut,Sugarcane,1998,118335.0,7667161.0,Whole Year
+Meerut,Sugarcane,1999,119706.0,6809356.0,Whole Year
+Meerut,Sugarcane,2000,120582.0,7450038.0,Whole Year
+Meerut,Sugarcane,2001,122707.0,7932762.0,Whole Year
+Meerut,Sugarcane,2002,127563.0,7963503.0,Whole Year
+Meerut,Sugarcane,2003,128721.0,8302505.0,Whole Year
+Dehradun,Sugarcane,2000,64543.0,3762857.0,Whole Year
+Dehradun,Sugarcane,2001,67615.0,3941955.0,Whole Year
+Dehradun,Sugarcane,2002,6071.0,334148.0,Whole Year
+Dehradun,Sugarcane,2003,8154.0,448470.0,Whole Year
+Dehradun,Sugarcane,2004,5324.0,282704.0,Whole Year
+Dehradun,Sugarcane,2005,4899.0,322354.0,Whole Year
+Dehradun,Sugarcane,2006,4855.0,309749.0,Whole Year
+Dehradun,Sugarcane,2007,4988.0,314244.0,Whole Year
+Dehradun,Sugarcane,2008,4966.0,313851.0,Whole Year
+Dehradun,Sugarcane,2009,4556.0,267437.0,Whole Year
+Dehradun,Sugarcane,2010,4546.0,266850.0,Whole Year
+Dehradun,Sugarcane,2011,4414.0,264840.0,Whole Year
+Dehradun,Sugarcane,2012,4420.0,266084.0,Whole Year
+Dehradun,Sugarcane,2013,3905.0,254607.0,Whole Year
+Haridwar,Sugarcane,2002,72498.0,4487626.0,Whole Year
+Haridwar,Sugarcane,2003,69922.0,4328172.0,Whole Year
+Haridwar,Sugarcane,2004,67703.0,4204356.0,Whole Year
+Haridwar,Sugarcane,2005,70591.0,4390760.0,Whole Year
+Haridwar,Sugarcane,2006,74944.0,4601562.0,Whole Year
+Haridwar,Sugarcane,2007,74811.0,4630801.0,Whole Year
+Haridwar,Sugarcane,2008,69035.0,3569110.0,Whole Year
+Haridwar,Sugarcane,2009,66518.0,4011035.0,Whole Year
+Haridwar,Sugarcane,2010,68331.0,4120359.0,Whole Year
+Haridwar,Sugarcane,2011,69409.0,4199245.0,Whole Year
+Haridwar,Sugarcane,2012,72123.0,4363442.0,Whole Year
+Haridwar,Sugarcane,2013,75730.0,4286318.0,Whole Year
+Pantnagar,Sugarcane,2000,38399.0,2292420.0,Whole Year
+Pantnagar,Sugarcane,2001,38268.0,2284600.0,Whole Year
+Pantnagar,Sugarcane,2002,37481.0,2170150.0,Whole Year
+Pantnagar,Sugarcane,2003,33626.0,1946945.0,Whole Year
+Pantnagar,Sugarcane,2004,28646.0,1612770.0,Whole Year
+Pantnagar,Sugarcane,2005,27691.0,1650384.0,Whole Year
+Pantnagar,Sugarcane,2006,34385.0,2073416.0,Whole Year
+Pantnagar,Sugarcane,2007,37367.0,2316754.0,Whole Year
+Pantnagar,Sugarcane,2008,29252.0,1553281.0,Whole Year
+Pantnagar,Sugarcane,2009,24908.0,1559241.0,Whole Year
+Pantnagar,Sugarcane,2010,25570.0,1600682.0,Whole Year
+Pantnagar,Sugarcane,2011,26434.0,1638908.0,Whole Year
+Pantnagar,Sugarcane,2012,23471.0,1466938.0,Whole Year
+Pantnagar,Sugarcane,2013,22948.0,1298857.0,Whole Year

@@ -1,0 +1,15 @@
+{
+  "holdout": "2020\u20132023",
+  "train_windows": 1320,
+  "test_windows": 240,
+  "mae": {
+    "temperature_c": 1.2804532051086426,
+    "rainfall_mm": 60.010677337646484,
+    "humidity_pct": 8.227581024169922
+  },
+  "pooled_monthly_climatology_mae": {
+    "temperature_c": 2.3000365805335674,
+    "rainfall_mm": 47.36152624440634,
+    "humidity_pct": 11.502657258774574
+  }
+}
